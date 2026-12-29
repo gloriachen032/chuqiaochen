@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sony Pictures Entertainment · Gloria (Chuqiao) Chen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--z:1;--navy:#1E2440;--cream:#F3EEE6;--mustard:#E2B13C;--ink2:#3A4366;--card:#FBF8F2;--gut:clamp(22px,6.95vw,100px)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--cream);color:var(--navy);font:16px/1.6 'Source Serif 4',Georgia,serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:calc(1240px + 2 * var(--gut));margin:0 auto;padding:0 var(--gut)}
+h1,h2,h3{font-family:'Inter Tight',system-ui,sans-serif;font-weight:500;letter-spacing:-.02em;margin:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+header{background:var(--navy);color:var(--cream);padding:calc(48px * var(--z)) 0 48px}
+header nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:nowrap;gap:12px;box-sizing:content-box;height:calc(22px * var(--z));padding-bottom:calc(30px * var(--z));border-bottom:1px solid #3A4366}
+header .brand{font-family:'Cormorant Garamond',serif;font-size:calc(18px * var(--z));letter-spacing:.12em;line-height:calc(22px * var(--z))}
+header .links{display:flex;flex-wrap:nowrap;gap:calc(28px * var(--z));font:500 calc(12px * var(--z)) 'Inter Tight',sans-serif;letter-spacing:.08em}
+header .on{color:var(--mustard)}
+header h1{margin-top:44px;font-size:clamp(44px,5.4vw,72px);line-height:1;letter-spacing:-.03em}
+
+/* the map */
+.map{padding-top:48px;padding-bottom:64px}
+.frame{position:relative}
+.intro{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px 64px;align-items:center;padding-bottom:4px}
+.intro h2 .for{color:inherit}
+.bubble{position:relative;border:2px solid var(--mustard);border-radius:14px;padding:16px 22px;background:transparent}
+.bubble .sum{color:#C8961F;font:600 17px 'Inter Tight',sans-serif}
+.bubble .tag{position:absolute;top:-15px;left:26px;background:#DDA935;color:#fff;font:600 14px 'Inter Tight',sans-serif;letter-spacing:.02em;padding:5px 14px;border-radius:999px}
+.intro .chal{text-align:left;font-size:17px;line-height:1.6;margin:0;color:var(--ink2)}
+.challenge{position:relative;background:#EAC35E;padding:18px 24px 20px;border-radius:4px}
+.challenge h3{font-size:24px;color:var(--navy)}
+.challenge p{margin:8px 0 0;font-size:16px;line-height:1.55;color:var(--navy)}
+.kind{margin:0 0 10px;font-size:13px;font-weight:600;color:#7A5C14}
+.intro h2{font-size:clamp(34px,3.6vw,48px);line-height:1.02;letter-spacing:-.03em;white-space:nowrap;justify-self:start}
+
+.chal{margin:0;font-size:17px;line-height:1.6;color:var(--ink2)}
+.inside{position:relative;padding:8px 0 24px}
+.map{position:relative}
+.map>svg.route{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:0}
+.map>*:not(svg){position:relative;z-index:1}
+.step{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:72px;align-items:center;margin-top:84px}
+.step h3{font-size:30px;line-height:1.2;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.step.s3{margin-top:120px}
+.inside>.step:first-of-type{margin-top:56px}
+.step .t2{padding-left:28px}
+.step .t2>p,.step .t2>p.d,.step .t2>a{margin-left:40px}
+
+.dot{flex:none;width:28px;height:28px;border-radius:50%;background:var(--mustard);display:inline-flex;align-items:center;justify-content:center;font:500 13px 'Inter Tight',sans-serif;color:var(--navy)}
+.tool{font:500 22px/1.2 'Inter Tight',sans-serif;letter-spacing:-.01em;color:#B8862A}
+.sep{color:#B8862A;font-size:22px;margin:0 -4px}
+.step h3{margin-bottom:14px;flex-wrap:nowrap;white-space:nowrap;gap:10px}
+@media(max-width:860px){.step h3{flex-wrap:wrap;white-space:normal}}
+.step p.d{margin:0;font-size:16px;line-height:1.65;color:var(--ink2);max-width:52ch}
+.ins{margin:12px 0 0;font-size:15px;line-height:1.6;color:var(--ink2);max-width:56ch}
+.ins b{color:var(--navy);font:500 15px 'Inter Tight',sans-serif}
+strong{color:var(--navy);font-weight:600}
+.link{display:inline-block;margin-top:14px;font:500 15px 'Inter Tight',sans-serif;font-weight:500;border-bottom:1px solid var(--navy)}
+.result{margin:28px 0 0}
+.result h3{display:inline-block;font-size:36px;color:#C8961F}
+.result .big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 96px;margin-top:22px}
+.result p.lead{margin:12px 0 0;font-size:17px;max-width:none}
+@media(max-width:860px){
+  .step .t2>p,.step .t2>p.d,.step .t2>a{margin-left:0}.result .big{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.result .big b{display:block;font:500 clamp(44px,4.6vw,60px)/1 'Inter Tight',sans-serif;letter-spacing:-.03em}
+.result .big span{display:block;font-size:15px;max-width:none;color:var(--ink2);margin-top:6px}
+.result p{margin:16px 0 0;font-size:17px}
+.result p.fine{font-size:12px;color:#7A7163;margin-top:24px}
+/* collage for step 1: stand-ins until the real screenshots arrive */
+.collage{position:relative;height:300px}
+.collage .ph{position:absolute;box-shadow:0 10px 26px rgba(30,36,64,.16)}
+.collage .code{left:0;top:0;width:58%;height:200px;background:#1E2440;border-radius:8px;transform:rotate(-2deg);overflow:hidden}
+.bar3{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#2A3257}
+.bar3 i{width:9px;height:9px;border-radius:50%;background:#4A5378}
+.bar3 span{margin-left:8px;font-size:11px;color:#9AA2BC;font-family:ui-monospace,Menlo,monospace}
+.lines{display:grid;gap:11px;padding:18px 16px}
+.lines i{display:block;height:7px;border-radius:4px;background:#4A5378}
+.lines i.k{background:#E2B13C;opacity:.75;margin-left:18px}
+.collage .rfm{margin:0;right:0;top:10px;width:96%;background:#F3EEE6;padding:10px;transform:rotate(1.4deg);
+  box-shadow:0 1px 2px rgba(30,36,64,.10),0 6px 14px rgba(30,36,64,.12),0 18px 36px rgba(30,36,64,.14);z-index:2}
+.collage .rfm img{display:block;width:100%;height:auto}
+.collage .rs{left:-3%;bottom:-4px;width:150px;padding:10px 14px;background:#ECE6DB;border-radius:6px;transform:rotate(-3deg);z-index:3}
+.collage .rs img{display:block;width:100%;height:auto}
+.collage::before,.stack::before{content:"";position:absolute;z-index:0;background-image:radial-gradient(rgba(30,36,64,.28) 1px,transparent 1.3px);background-size:7px 7px;pointer-events:none}
+.collage::before{left:-6%;top:-28px;width:46%;height:150px}
+.stack::before{right:-8%;bottom:-30px;width:44%;height:170px}
+/* overlapping charts for step 2 */
+.stack{position:relative;height:400px}
+.chart{position:absolute;width:96%;background:#F3EEE6;padding:14px 16px 12px;cursor:pointer;transition:transform .35s,box-shadow .35s;display:block;
+  box-shadow:0 1px 2px rgba(30,36,64,.10),0 6px 14px rgba(30,36,64,.12),0 18px 36px rgba(30,36,64,.14)}
+.chart img{display:block;width:100%;height:auto}
+.chart.c1{left:-4%;top:0;transform:rotate(-1.6deg)}
+.chart.c2{right:-6%;top:120px;width:74%;transform:rotate(2.2deg)}
+.chart.front{z-index:2}
+.chart:hover{box-shadow:0 2px 4px rgba(30,36,64,.12),0 10px 22px rgba(30,36,64,.16),0 26px 48px rgba(30,36,64,.18)}
+.chart .key{display:flex;gap:14px;margin-top:8px;font-size:11px;color:var(--ink2)}
+.chart h4{margin:0;font:600 14px Barlow,sans-serif}
+.key{display:flex;gap:14px;margin-top:4px;font-size:11px;color:var(--ink2)}
+.key i{display:inline-block;width:12px;height:7px;margin-right:5px}
+.bars{flex:1;display:flex;flex-direction:column;justify-content:space-between;margin-top:8px}
+.bar{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:center;column-gap:8px;font-size:12px;white-space:nowrap}
+.bar.hl .n{font-weight:600}
+.bar .v{display:grid;gap:2px}
+.bar .v div{display:flex;align-items:center;gap:5px;height:6px;font-size:10px;line-height:1}
+.bar .v span{height:100%}
+.chart table{flex:1;width:100%;border-collapse:collapse;margin-top:6px;font-size:11px}
+.chart th{font-weight:500;color:var(--ink2);padding-bottom:2px}.chart th:first-child,.chart td:first-child{text-align:left}
+.chart td{text-align:center;border:2px solid var(--card)}.chart td:first-child{width:78px;font-size:12px}
+
+footer{background:var(--navy);color:var(--cream);padding:48px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+footer .t{font-family:'Inter Tight',sans-serif;letter-spacing:-.02em;font-size:clamp(28px,3.4vw,42px)}
+.oneway{display:inline-flex;padding:5px;background:var(--mustard);border-radius:6px}
+.oneway span{display:inline-flex;align-items:center;gap:12px;background:var(--navy);color:var(--mustard);border-radius:3px;padding:9px 13px 9px 16px;font:600 15px 'Inter Tight',sans-serif;letter-spacing:.06em}
+
+@media(max-width:860px){
+  .inside{padding:8px 0 32px}
+  .intro{grid-template-columns:minmax(0,1fr)}.intro h2{white-space:normal}.step .t2{padding-left:0}
+  .step{grid-template-columns:minmax(0,1fr);row-gap:24px;margin-top:48px}
+  .step:nth-of-type(2) .stack{order:2}
+  .collage{height:240px}.stack{height:300px}.chart.c1{left:0;width:94%}.chart.c2{right:0;top:90px;width:80%}
+}
+.nextrow{display:flex;justify-content:flex-end;padding-bottom:88px}
+.nextbtn{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 22px;border:1px solid #1E2440;font:400 14px 'Inter Tight',sans-serif;letter-spacing:.05em;color:#1E2440}
+.nextbtn:hover{background:#1E2440;color:#F3EEE6}
+@media(min-width:861px){
+.step.s1>.col:first-child{max-width:444px}
+.step.s1 p.d{max-width:none}
+.step.s1 h3{flex-wrap:nowrap;white-space:nowrap}
+.step.s1+.step{margin-top:124px}
+}
+.step h3{align-items:baseline}
+.step h3 .dot{align-self:center}
+@media(min-width:861px){
+.step.s3{grid-template-columns:auto minmax(0,1fr);column-gap:64px}
+.step.s3>.col:last-child{padding-right:100px}
+.step.s3 p.d{max-width:none}
+}
+.soc{padding-top:40px;padding-bottom:96px}
+.soc .lede{margin:0 0 40px;font-size:17px;line-height:1.5;color:#2A3150}
+.soc .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.post{display:flex;flex-direction:column;background:#FBF8F2;border:1px solid #E2DACB;transition:transform .3s,box-shadow .3s}
+.post:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(30,36,64,.12)}
+.post .ph{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.post .av{flex:none;width:32px;height:32px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#F3EEE6;font:600 12px 'Inter Tight',sans-serif;box-shadow:0 0 0 2px #FBF8F2,0 0 0 3.5px #E2B13C}
+.post .who{display:flex;flex-direction:column;min-width:0;line-height:1.2;font-family:'Inter Tight',sans-serif}
+.post .who b{font-weight:600;font-size:14px;color:#1E2440}
+.post .who i{font-style:normal;font-size:12px;color:#6B7290}
+.post .more{margin-left:auto;color:#6B7290;letter-spacing:.1em}
+.post .img{aspect-ratio:4/5;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 22%,#E9E2D5),color-mix(in srgb,var(--c) 55%,#E9E2D5));display:flex;align-items:center;justify-content:center}
+.post .img span{font:500 12px 'Inter Tight',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(30,36,64,.55);border:1px dashed rgba(30,36,64,.35);padding:6px 10px}
+.post .acts{display:flex;align-items:center;gap:14px;padding:12px 14px 4px}
+.post .acts>svg{width:22px;height:22px;fill:none;stroke:#1E2440;stroke-width:1.5;stroke-linejoin:round}
+.post .foot{margin:auto 14px 0;padding:14px 0 16px;border-top:1px solid #E2DACB}
+.post .view{display:inline-flex;align-items:center;gap:6px;font:500 12px 'Inter Tight',sans-serif;letter-spacing:.06em;color:#1E2440}
+.post .ar{width:22px;height:8px;fill:none;stroke:currentColor;stroke-width:1.2}
+.post:hover .view{color:#B8862A}
+.post .cap{margin:14px 14px 0;font-size:15px;line-height:1.5;color:#2A3150}
+.post .cap b{font:600 14px 'Inter Tight',sans-serif;color:#1E2440;margin-right:4px}
+.post .tags{margin:8px 14px 18px;font:500 12.5px 'Inter Tight',sans-serif;color:#B8862A;line-height:1.5}
+@media(max-width:1100px){.soc .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.soc .grid{grid-template-columns:1fr}}
+.soonpg{padding:160px 0 180px;text-align:center}
+.soonpg .k{font:500 13px 'Inter Tight',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#B8862A;margin:0 0 14px}
+.soonpg h2{margin:0;font:500 56px/1.05 'Inter Tight',sans-serif;letter-spacing:-.02em;color:#1E2440}
+.soonpg p.d{margin:20px auto 0;max-width:520px;font-size:17px;line-height:1.6;color:#2A3150}
+.soonpg .bt{display:flex;justify-content:center;gap:14px;margin-top:40px}
+.soonpg .back{display:inline-flex;align-items:center;gap:8px;font:500 12px 'Inter Tight',sans-serif;letter-spacing:.08em;color:#1E2440;margin-bottom:64px}
+</style>
+<script>(function(){function z(){document.documentElement.style.setProperty('--z',Math.min(1,innerWidth/1440))}z();addEventListener('resize',z)})();</script></head>
+<body>
+<header><div class="wrap">
+  <nav><a class="brand" href="index.html">GLORIA CHEN</a>
+  <div class="links"><a href="analytics.html">DATA ANALYTICS</a><a class="on" href="social.html">SOCIAL MEDIA</a><a href="projects.html">PROJECT MANAGEMENT</a><a href="content.html">CREATIVE WORK</a><a href="#contact">CONTACT</a></div></nav>
+  <h1>SOCIAL MEDIA</h1>
+</div></header>
+
+<main class="wrap soonpg"><h2>Coming soon…</h2></main>
+
+
+<footer id="contact" style="background:#1E2440;color:#F3EEE6;padding:96px 0 0">
+<div class="wrap">
+<div style="display:flex;width:100%;justify-content:space-between;align-items:flex-end;gap:48px;padding-bottom:88px;">
+<div>
+<h2 style="margin:0;font-family:'Inter Tight',sans-serif;font-weight:500;font-size:52px;line-height:1;letter-spacing:-.02em;">LET&#39;S CONNECT</h2>
+<a href="mailto:gloriachen032@gmail.com" style="display:inline-block;margin-top:14px;font-family:'Inter Tight',sans-serif;font-weight:500;font-size:52px;line-height:1;letter-spacing:-.02em;color:#E2B13C;border-bottom:2px solid #E2B13C;padding-bottom:4px;">gloriachen032@gmail.com</a>
+</div>
+<div style="font-family:'Inter Tight',sans-serif;display:flex;justify-content:flex-end;gap:32px;font-size:13px;letter-spacing:.2em;"><a href="#">LINKEDIN ↗</a><a href="#">RESUME ↗</a></div>
+</div></div>
+<div style="height:30px;background:#E2B13C;display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:12px;letter-spacing:.04em;color:#1E2440;">© 2026 Gloria Chuqiao Chen</div>
+</footer>
+
+
+</body>
+</html>

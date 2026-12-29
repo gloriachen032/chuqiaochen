@@ -8,18 +8,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#1E2440;--cream:#F3EEE6;--mustard:#E2B13C;--ink2:#3A4366;--card:#FBF8F2;--gut:clamp(22px,7.5vw,112px)}
+:root{--z:1;--navy:#1E2440;--cream:#F3EEE6;--mustard:#E2B13C;--ink2:#3A4366;--card:#FBF8F2;--gut:clamp(22px,6.95vw,100px)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--cream);color:var(--navy);font:16px/1.6 'Source Serif 4',Georgia,serif}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:calc(1080px + 2 * var(--gut));margin:0 auto;padding:0 var(--gut)}
+.wrap{max-width:calc(1240px + 2 * var(--gut));margin:0 auto;padding:0 var(--gut)}
 h1,h2,h3{font-family:'Inter Tight',system-ui,sans-serif;font-weight:500;letter-spacing:-.02em;margin:0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
-header{background:var(--navy);color:var(--cream);padding:24px 0 48px}
-header nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 28px}
-header .brand{font-family:'Cormorant Garamond',serif;font-size:17px;letter-spacing:.12em}
-header .links{display:flex;flex-wrap:wrap;gap:10px 28px;font:500 12px 'Inter Tight',sans-serif;letter-spacing:.08em}
+header{background:var(--navy);color:var(--cream);padding:calc(48px * var(--z)) 0 48px}
+header nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:nowrap;gap:12px;box-sizing:content-box;height:calc(22px * var(--z));padding-bottom:calc(30px * var(--z));border-bottom:1px solid #3A4366}
+header .brand{font-family:'Cormorant Garamond',serif;font-size:calc(18px * var(--z));letter-spacing:.12em;line-height:calc(22px * var(--z))}
+header .links{display:flex;flex-wrap:nowrap;gap:calc(28px * var(--z));font:500 calc(12px * var(--z)) 'Inter Tight',sans-serif;letter-spacing:.08em}
 header .on{color:var(--mustard)}
 header h1{margin-top:44px;font-size:clamp(44px,5.4vw,72px);line-height:1;letter-spacing:-.03em}
 
@@ -124,12 +124,28 @@ footer .t{font-family:'Inter Tight',sans-serif;letter-spacing:-.02em;font-size:c
   .step:nth-of-type(2) .stack{order:2}
   .collage{height:240px}.stack{height:300px}.chart.c1{left:0;width:94%}.chart.c2{right:0;top:90px;width:80%}
 }
+.nextrow{display:flex;justify-content:flex-end;padding-bottom:88px}
+.nextbtn{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 22px;border:1px solid #1E2440;font:400 14px 'Inter Tight',sans-serif;letter-spacing:.05em;color:#1E2440}
+.nextbtn:hover{background:#1E2440;color:#F3EEE6}
+@media(min-width:861px){
+.step.s1>.col:first-child{max-width:444px}
+.step.s1 p.d{max-width:none}
+.step.s1 h3{flex-wrap:nowrap;white-space:nowrap}
+.step.s1+.step{margin-top:124px}
+}
+.step h3{align-items:baseline}
+.step h3 .dot{align-self:center}
+@media(min-width:861px){
+.step.s3{grid-template-columns:auto minmax(0,1fr);column-gap:64px}
+.step.s3>.col:last-child{padding-right:100px}
+.step.s3 p.d{max-width:none}
+}
 </style>
-</head>
+<script>(function(){function z(){document.documentElement.style.setProperty('--z',Math.min(1,innerWidth/1440))}z();addEventListener('resize',z)})();</script></head>
 <body>
 <header><div class="wrap">
   <nav><a class="brand" href="index.html">GLORIA CHEN</a>
-  <div class="links"><a class="on" href="analytics.html">DATA ANALYTICS</a><a href="social.html">SOCIAL MEDIA</a><a href="projects.html">PROJECT MANAGEMENT</a><a href="content.html">CREATIVE WORK</a><a href="index.html#contact">CONTACT</a></div></nav>
+  <div class="links"><a class="on" href="analytics.html">DATA ANALYTICS</a><a href="social.html">SOCIAL MEDIA</a><a href="projects.html">PROJECT MANAGEMENT</a><a href="content.html">CREATIVE WORK</a><a href="#contact">CONTACT</a></div></nav>
   <h1>DATA ANALYTICS</h1>
 </div></header>
 
@@ -146,9 +162,9 @@ footer .t{font-family:'Inter Tight',sans-serif;letter-spacing:-.02em;font-size:c
     </div>
     <div class="inside">
 
-      <section class="step">
+      <section class="step s1">
         <div class="col">
-          <h3>Data Validation <span class="dot">1</span><span class="tool">R / SQL</span></h3>
+          <h3>Data Validation<span class="sep">·</span><span class="tool">R / SQL</span><span class="dot">1</span></h3>
           <p class="d">I <strong>audited customer classifications</strong> against purchase histories and applied <strong>ANOVA, Tukey HSD, and chi-square tests</strong> to evaluate behavioral and financial differences across seven loyalty segments.</p>
         </div>
         <div class="col collage" aria-label="RFM segment chart built in R">
@@ -178,10 +194,11 @@ footer .t{font-family:'Inter Tight',sans-serif;letter-spacing:-.02em;font-size:c
 
       <section class="step s3">
         <div class="col">
-          <h3>A/B Testing &amp; Measurement <span class="dot">3</span><span class="tool">Klaviyo</span></h3>
+          <h3>A/B Testing &amp; Email Campaign<span class="sep">·</span><span class="tool">Klaviyo</span><span class="dot">3</span></h3>
         </div>
         <div class="col">
-          <p class="d">Drawing on these insights, I defined <strong>campaign objectives</strong>, identified <strong>target audiences</strong>, and developed <strong>messaging strategies</strong> for two <strong>targeted email campaigns</strong>, each with an <strong>A/B test</strong>. I then used <strong>R to generate segment-specific email lists</strong>, reviewed email creative with Urban Plates’ marketing team, and <strong>evaluated campaign performance</strong> against control groups.</p>
+          <p class="d">Drawing on these insights, I defined <strong>campaign objectives</strong>, identified <strong>target audiences</strong>, and developed <strong>messaging strategies</strong> for two <strong>targeted email campaigns</strong>, each with an <strong>A/B test</strong>.</p>
+          <p class="d" style="margin-top:12px">I then used <strong>R to generate segment-specific email lists</strong>, reviewed email creative with Urban Plates’ marketing team, and <strong>evaluated campaign performance</strong> against control groups.</p>
         </div>
       </section>
     </div>
@@ -195,8 +212,18 @@ footer .t{font-family:'Inter Tight',sans-serif;letter-spacing:-.02em;font-size:c
   </section>
 </main>
 
-<footer><div class="wrap"><div class="t">Next: Social Media Strategy</div>
-<a class="oneway" href="social.html"><span>NEXT<svg aria-hidden="true" width="46" height="18" viewBox="0 0 46 18"><path d="M46 9 L32 0 V6 H0 V12 H32 V18 Z" fill="#E2B13C"/></svg></span></a></div></footer>
+<section class="wrap nextrow"><a class="nextbtn" href="social.html">NEXT: SOCIAL MEDIA PROJECTS<svg aria-hidden="true" width="28" height="10" viewBox="0 0 28 10"><path d="M0 5H27M22 1l5 4-5 4" fill="none" stroke="currentColor" stroke-width="1"/></svg></a></section>
+<footer id="contact" style="background:#1E2440;color:#F3EEE6;padding:96px 0 0">
+<div class="wrap">
+<div style="display:flex;width:100%;justify-content:space-between;align-items:flex-end;gap:48px;padding-bottom:88px;">
+<div>
+<h2 style="margin:0;font-family:'Inter Tight',sans-serif;font-weight:500;font-size:52px;line-height:1;letter-spacing:-.02em;">LET&#39;S CONNECT</h2>
+<a href="mailto:gloriachen032@gmail.com" style="display:inline-block;margin-top:14px;font-family:'Inter Tight',sans-serif;font-weight:500;font-size:52px;line-height:1;letter-spacing:-.02em;color:#E2B13C;border-bottom:2px solid #E2B13C;padding-bottom:4px;">gloriachen032@gmail.com</a>
+</div>
+<div style="font-family:'Inter Tight',sans-serif;display:flex;justify-content:flex-end;gap:32px;font-size:13px;letter-spacing:.2em;"><a href="#">LINKEDIN ↗</a><a href="#">RESUME ↗</a></div>
+</div></div>
+<div style="height:30px;background:#E2B13C;display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:12px;letter-spacing:.04em;color:#1E2440;">© 2026 Gloria Chuqiao Chen</div>
+</footer>
 
 <script>
 {
